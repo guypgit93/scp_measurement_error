@@ -1,0 +1,18 @@
+# ── FRS data — never commit (restricted access via UK Data Service EUL) ──────
+data/
+*.tab
+*.csv
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# ── OS / editor ───────────────────────────────────────────────────────────────
+.DS_Store
+*.swp
+.idea/
+.vscode/
